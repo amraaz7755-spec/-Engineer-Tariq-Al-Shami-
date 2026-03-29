@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المهندس طارق الشامي | الموقع الشخصي</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e293b;
+            --text-color: #334155;
+            --bg-color: #f8fafc;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--white);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin: 0 15px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--secondary-color);
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            color: var(--white);
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            background: var(--primary-color);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-3px);
+        }
+
+        /* Sections Styling */
+        section {
+            padding: 100px 10% 60px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            display: inline-block;
+            border-bottom: 4px solid var(--primary-color);
+            padding-bottom: 10px;
+        }
+
+        /* Grid Layouts */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        /* Cards */
+        .card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card i {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        /* Contact Section */
+        .contact-info {
+            text-align: center;
+        }
+
+        .social-links {
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            font-size: 2rem;
+            margin: 0 15px;
+            color: var(--secondary-color);
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            color: var(--primary-color);
+        }
+
+        footer {
+            background: var(--secondary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">م. طارق الشامي</div>
+        <ul class="nav-links">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#about">عني</a></li>
+            <li><a href="#skills">المهارات</a></li>
+            <li><a href="#projects">المشاريع</a></li>
+            <li><a href="#contact">اتصل بي</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>المهندس طارق الشامي</h1>
+        <p>مهندس متخصص في تقديم الحلول الهندسية المبتكرة وتطوير المشاريع</p>
+        <a href="#contact" class="btn">تواصل معي الآن</a>
+    </section>
+
+    <section id="about">
+        <div class="section-title">
+            <h2>من أنا</h2>
+        </div>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <p>أنا طارق الشامي، مهندس طموح أمتلك خبرة في التخطيط والتنفيذ. أسعى دائماً لدمج الدقة الهندسية مع التكنولوجيا الحديثة لتقديم نتائج تفوق التوقعات. شغفي يكمن في حل المشكلات المعقدة وبناء هياكل مستدامة.</p>
+        </div>
+    </section>
+
+    <section id="skills" style="background: #f1f5f9;">
+        <div class="section-title">
+            <h2>مهاراتي</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-drafting-compass"></i>
+                <h3>التخطيط الهندسي</h3>
+                <p>إدارة وتصميم المخططات الهندسية بدقة عالية.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-tasks"></i>
+                <h3>إدارة المشاريع</h3>
+                <p>قيادة الفرق وضمان تنفيذ المشاريع في وقتها المحدد.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-laptop-code"></i>
+                <h3>البرامج الهندسية</h3>
+                <p>إتقان العمل على AutoCAD, Revit ومجموعة برامج Office.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="section-title">
+            <h2>أبرز المشاريع</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>مشروع المجمع السكني</h3>
+                <p>تصميم وإشراف كامل على مجمع سكني حديث بمواصفات عالمية.</p>
+            </div>
+            <div class="card">
+                <h3>تطوير البنية التحتية</h3>
+                <p>مشروع متكامل لتطوير شبكات الطرق والخدمات في منطقة (اسم المنطقة).</p>
+            </div>
+            <div class="card">
+                <h3>استشارات هندسية</h3>
+                <p>تقديم حلول تقنية لعدد من الشركات الكبرى لزيادة كفاءة الإنتاج.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="section-title">
+            <h2>تواصل معي</h2>
+        </div>
+        <div class="contact-info">
+            <p>هل لديك مشروع ترغب في البدء به؟ أنا متاح للاستشارات والعمل.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="mailto:tareq@example.com"><i class="fas fa-envelope"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p style="margin-top: 20px;">البريد الإلكتروني: tareq@example.com</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2024 | المهندس طارق الشامي</p>
+    </footer>
+
+</body>
+</html>
+
